@@ -1,7 +1,7 @@
 # listings/serializers.py
 from rest_framework import serializers
-from alx_travel_app.listings.models import Listing, Booking, Review  # Modifié
-from django.contrib.auth import get_user_model  # Correct - pas besoin de modification
+from alx_travel_app.listings.models import Listing, Booking, Review
+from django.contrib.auth import get_user_model
 
 User = get_user_model() # Obtenez le modèle User actif
 
